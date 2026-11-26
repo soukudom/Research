@@ -10,7 +10,7 @@ DOI: 10.36227/techrxiv.20145539.v1
 
 [4] Dataset Catalog Tools https://github.com/FETA-Project/DatasetCatalog-Tools
 
-[5] J. Pešek, D. Soukup and T. Čejka, "Active Learning Framework For Long-term Network Traffic Classification," 2023 IEEE 13th Annual Computing and Communication Workshop and Conference (CCWC), Las Vegas, NV, USA, 2023, pp. 0893-0899, doi: 10.1109/CCWC57344.2023.10099065.
+[5] J. Pešek, D. Soukup and T. Čejka, "Active Learning Framework For Long-term Network Traffic Classification," 2023 IEEE 13th Annual Computing and Communication Workshop and Conference (CCWC), Las Vegas, NV, USA, 2023, doi: 10.1109/CCWC57344.2023.10099065.
 
 [6] Active Learning Framework tool https://github.com/CESNET/ALF
 
