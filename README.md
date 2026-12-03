@@ -1,7 +1,7 @@
 # Research
 Summary of my PhD research:
 
-[1] D. Soukup, P. Tisovčík, K. Hynek and T. Čejka, "Towards Evaluating Quality of Datasets for Network Traffic Domain," 2021 17th International Conference on Network and Service Management (CNSM), Izmir, Turkey, 2021, pp. 264-268, doi: 10.23919/CNSM52442.2021.9615601.
+[1] D. Soukup, P. Tisovčík, K. Hynek and T. Čejka, "Towards Evaluating Quality of Datasets for Network Traffic Domain," 2021 17th International Conference on Network and Service Management (CNSM), Izmir, Turkey, 2021, doi: 10.23919/CNSM52442.2021.9615601.
 
 [2] Soukup, D., Uhříček, D., Vašata, D., Čejka, T. (2024). Machine Learning Metrics for Network Datasets Evaluation. In: Meyer, N., Grocholewska-Czuryło, A. (eds) ICT Systems Security and Privacy Protection. SEC 2023. IFIP Advances in Information and Communication Technology, Springer, Cham. https://doi.org/10.1007/978-3-031-56326-3_22
 
